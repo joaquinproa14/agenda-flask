@@ -8,7 +8,9 @@ def agenda():
         "Martes": "Lengua",
         "Miércoles": "Ciencias",
         "Jueves": "Historia",
-        "Viernes": "Inglés"
+        "Viernes": "Inglés",
+        "Sábado": "Deporte"
+
     }
     html = "<h1>Agenda Semanal</h1><table border='1'>"
     for dia, materia in materias.items():
